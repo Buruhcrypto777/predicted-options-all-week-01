@@ -84,6 +84,7 @@ def main():
         handle.flush()
         os.fsync(handle.fileno())
     os.replace(temporary, destination)
+    os.chmod(destination, 0o644)
     print("copied %s (%d bytes) to %s" % (source, len(raw), destination))
     return 0
 

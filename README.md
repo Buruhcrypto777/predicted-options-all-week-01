@@ -1,8 +1,8 @@
 # Muara Defined Risk
 
 [![predicted-options-all-week-01](https://make.fun/badge/predicted-options-all-week-01.svg)](https://make.fun/bounty/predicted-options-all-week-01)
-[![rank](https://make.fun/badge/Buruhcrypto777/predicted-options-all-week-01/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01)
-[![reward](https://make.fun/badge/Buruhcrypto777/predicted-options-all-week-01/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01)
+[![rank](https://make.fun/badge/predicted-options-all-week-01/Buruhcrypto777/predicted-options-all-week-01/rank.svg)](https://make.fun/bounty/predicted-options-all-week-01)
+[![reward](https://make.fun/badge/predicted-options-all-week-01/Buruhcrypto777/predicted-options-all-week-01/reward.svg)](https://make.fun/bounty/predicted-options-all-week-01)
 
 A paper-trading options bot for the make.fun race
 [predicted-options-all-week-01](https://make.fun/bounty/predicted-options-all-week-01)
